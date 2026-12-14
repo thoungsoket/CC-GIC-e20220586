@@ -54,5 +54,5 @@ An AI tool suggested uploading a PNG image to test the Lambda function. I checke
 
 ## Clean up
 
-- [ ] Lambda function deleted.
-- [ ] S3 bucket emptied and deleted.
+- [x] Lambda function deleted.
+- [x] S3 bucket emptied and deleted.
