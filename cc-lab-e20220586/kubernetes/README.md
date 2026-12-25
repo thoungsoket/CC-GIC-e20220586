@@ -11,33 +11,35 @@
 
 ## 1. Local cluster
 
-[Docker Desktop with tickets-web, 3/3 pods](images/01-local-cluster.png)
+![Docker Desktop with tickets-web, 3/3 pods](images/01-local-cluster.png)
 
 ## 2. Version 1 in the browser
 
-[Campus Tickets v1 with my student ID](images/02-local-v1.png)
+![Campus Tickets v1 with my student ID](images/02-local-v1.png)
 
 ## 3. Self-healing
 
-[The deleted pod and its replacement](images/03-self-healing.png)
+![The deleted pod and its replacement](images/03-self-healing.png)
 
 ## 4. Version 2 in the browser
 
-[Campus Tickets v2 with my student ID](images/04-local-v2.png)
+![Campus Tickets v2 with my student ID](images/04-local-v2.png)
+
+---
 
 # Part 2 — Amazon EKS
 
 ## 5. EKS cluster
 
-[tickets-eks, Active](images/05-eks-cluster.png)
+![tickets-eks, Active](images/05-eks-cluster.png)
 
 ## 6. Image in ECR
 
-[ECR repository tickets-web with the image v2](images/06-ecr-image.png)
+![ECR repository tickets-web with the image v2](images/06-ecr-image.png)
 
 ## 7. Nodes
 
-[Two nodes, Ready](images/07-eks-nodes.png)
+![Two nodes, Ready](images/07-eks-nodes.png)
 
 ## 8. Application on AWS
 
@@ -45,11 +47,11 @@
 - **Tested by:** Alone, Player 11, Room 22
 - **Tests passed:** 7 of 7
 
-[The load balancer with the DNS name of my web address](images/08-load-balancer.png)
+![The load balancer with the DNS name of my web address](images/08-load-balancer.png)
 
 ## 9. High availability
 
-[The pods before and after the node was drained](images/09-node-drain.png)
+![The pods before and after the node was drained](images/09-node-drain.png)
 
 ## Files
 
@@ -81,6 +83,8 @@
 ### 5. Compare EKS with the ECS service on Fargate from Lab 9. Name one thing you had to manage in this lab that Fargate managed for you, and one advantage of using Kubernetes.
 
 **Answer:** With EKS, I had to manage the EC2 worker nodes. With Fargate, AWS manages the servers for me. One advantage of Kubernetes is that I can use the same YAML files in different environments.
+
+---
 
 ## Clean up
 
